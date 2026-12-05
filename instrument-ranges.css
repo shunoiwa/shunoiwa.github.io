@@ -1,0 +1,70 @@
+.range-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 0;
+}
+.range-legend { display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: 14px; }
+.range-legend > span { display: inline-flex; align-items: center; gap: 8px; }
+.range-legend-note { color: var(--muted); }
+.range-line { width: 28px; border-top: 2px solid var(--ink); }
+.range-line.is-dotted { border-top-style: dotted; }
+.range-pitch-mode { display: flex; gap: 0; padding: 0; margin: 0; border: 1px solid var(--ink); }
+.range-pitch-mode label { display: flex; align-items: center; gap: 6px; padding: 7px 12px; cursor: pointer; font-size: 14px; }
+.range-pitch-mode label:has(input:checked) { background: var(--soft); }
+.range-pitch-mode label + label { border-left: 1px solid var(--ink); }
+.range-pitch-mode input { margin: 0; }
+.range-group { border-bottom: 1px solid var(--line); }
+.range-group > summary {
+  padding: 18px 4px;
+  cursor: pointer;
+  color: var(--ink);
+  font-weight: 750;
+  font-size: 18px;
+}
+.range-group > summary:hover { background: var(--soft); }
+.range-group > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.range-group .range-group { margin-left: 20px; border-bottom: 0; border-top: 1px solid var(--line); }
+.range-group .range-group > summary { font-size: 16px; }
+.range-instrument {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(0, 3fr);
+  gap: 12px 28px;
+  align-items: center;
+  padding: 24px 4px;
+  border-top: 1px solid var(--line);
+}
+.range-instrument > header { min-width: 0; }
+.range-instrument h3 { margin: 0 0 4px; font-size: 18px; line-height: 1.5; overflow-wrap: anywhere; }
+.range-instrument .range-instrument-en { margin: 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+.range-instrument .range-transpose { margin: 12px 0 0; color: var(--ink); font-size: 14px; }
+.range-instrument figure { min-width: 0; margin: 0; }
+.range-score { width: 100%; color: var(--ink); }
+.range-score svg { display: block; width: 100%; height: auto; overflow: visible; }
+.range-octave-label { fill: var(--ink); stroke: none; font-family: Georgia, serif; font-size: 14px; font-style: italic; }
+.range-connector { stroke: var(--ink); stroke-width: 2; fill: none; }
+.range-connector.is-advanced { stroke-dasharray: 1 5; stroke-linecap: round; }
+.range-numbers { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 8px 0 0; font-size: 14px; color: var(--muted); }
+.range-numbers dt { display: inline; }
+.range-numbers dd { display: inline; margin: 0 0 0 8px; color: var(--ink); }
+.range-instrument .range-remarks { grid-column: 2; margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.range-unpitched { margin: 8px 0; color: var(--muted); }
+.range-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+@media (max-width: 700px) {
+  .range-instrument { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 20px 0; }
+  .range-instrument .range-remarks { grid-column: 1; }
+  .range-group .range-group { margin-left: 10px; }
+  .range-instrument .range-transpose { margin-top: 6px; }
+}

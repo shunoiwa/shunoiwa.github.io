@@ -2,7 +2,7 @@
 
 MUSIC WEAGHK site work history and handoff notes
 
-Last updated: 2026-11-01
+Last updated: 2026-12-05
 Root directory used in the latest work: `D:\shunoiwa.github.io`
 
 This file records the practical history of the site migration and the song list tool so another PC or another editor can continue the project without needing the full chat history.
@@ -350,6 +350,21 @@ Important instrument rename:
 
 - `Tenoroon` was replaced by `Tenor Bassoon`.
 - Japanese display name is `テナーバスーン`.
+
+## Instrument Range Reference
+
+- `information.html` places the instrument reference immediately after the arrangement section and before Q&A.
+- `instrument-ranges.js` reads the existing classification tree and `detail` (also accepts `details`) from `songlist/inst.json`. Instrument names still come from `insts`; no changes to the catalog format are required.
+- Each category and nested subgroup uses native collapsible `details`. The first category is initially open; notation is rendered only for visible instrument rows.
+- Standard and advanced limits are concert-pitch MIDI values. `transpose` is added to concert pitch for the optional written-pitch view. Null ranges render as unspecified rather than MIDI zero.
+- Transposition labels use Japanese interval names (including compound intervals) and German instrument tunings, e.g. `完全4度下（in F）`. The tuning pitch class is the inverse of the concert-to-written offset; German B denotes B-flat, and H denotes B-natural.
+- Range captions and accessibility pitch labels also use German note names: C, Des, D, Es, E, F, Ges, G, As, A, B, H, retaining the existing octave numbers. Engraved note pitches are unchanged.
+- Instruments without any range limits or nonempty remarks are omitted, even if they have a transpose value. Empty subgroups and parent categories are also omitted. An instrument with remarks alone remains visible.
+- VexFlow 4.2.5 is vendored with its license under `vendor/vexflow/`; rendering needs no CDN or remote music font.
+- Whole-note endpoints are joined by a solid standard-range line and dotted advanced extensions. Each identical lower/upper limit independently omits its duplicate outer endpoint and dotted extension.
+- More than two ledger lines triggers octave notation (`8va`, `8vb`, `15ma`, `15mb`). Standard/advanced endpoints on the same side use a shared octave shift. Actual pitches remain unchanged in labels and accessibility descriptions. Broad ranges use a grand staff.
+- Nonempty `remarks` (or `remark`, `notes`, `note`, `comment`) is displayed as plain text; empty remarks are omitted. The live JSON is fetched on HTTP; file viewing and fetch failures use the embedded `instrument-data-fallback`. Refresh this fallback when editing instrument metadata for offline previews.
+- `instrument-ranges.css` is scoped to the information page. Private regression tests live in ignored `scripts/test-instrument-ranges.cjs` and cover all 66 instruments, duplicate endpoint removal, octave notation, mobile sizing, transposition, remarks, and disclosure keyboard controls.
 
 ## Map SVG Feature
 

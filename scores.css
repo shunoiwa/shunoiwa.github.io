@@ -129,7 +129,14 @@
 }
 .difficulty-explanation-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
 .difficulty-grade { min-width: 40px; color: var(--level-ink); font-size: 40px; font-weight: 800; line-height: 1; }
-.difficulty-explanation-heading h3 { margin: 0; font-size: 24px; line-height: 1.4; }
+.difficulty-explanation-heading h3 { display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0; font-size: 24px; line-height: 1.4; }
+.difficulty-icon {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  background: url("icons/difficulty.png") no-repeat 0 calc(var(--level-index, 0) * 100% / 6) / 100% 700%;
+  transition-property: none;
+}
 .difficulty-explanation p { margin: 0; color: var(--ink); font-size: 16px; line-height: 1.9; overflow-wrap: anywhere; }
 .is-ready .difficulty-explanation { transition: transform 0.22s ease, border-color 0.22s ease; }
 .is-ready .difficulty-explanation::before { transition: top 0.22s ease; }
@@ -153,6 +160,7 @@
   .difficulty-explanation-heading { gap: 10px; margin-bottom: 12px; }
   .difficulty-grade { min-width: 28px; font-size: 32px; }
   .difficulty-explanation-heading h3 { font-size: 19px; }
+  .difficulty-icon { width: 36px; height: 36px; }
   .difficulty-explanation p { font-size: 14px; line-height: 1.8; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -70,7 +70,10 @@
         <article class="difficulty-explanation" id="difficulty-explanation" aria-live="polite" aria-atomic="true">
           <div class="difficulty-explanation-heading">
             <span class="difficulty-grade" id="difficulty-grade"></span>
-            <h3 id="difficulty-title"></h3>
+            <h3>
+              <span id="difficulty-title"></span>
+              <span class="difficulty-icon" aria-hidden="true"></span>
+            </h3>
           </div>
           <p id="difficulty-description"></p>
         </article>
@@ -161,6 +164,7 @@
         document.getElementById("difficulty-description").textContent = level.description;
         guide.style.setProperty("--level-ink", colors[index]);
         guide.style.setProperty("--level-surface", surfaces[index]);
+        guide.style.setProperty("--level-index", index);
         buttons.forEach((button, buttonIndex) => {
           const selected = buttonIndex === index;
           button.classList.toggle("is-active", selected);
