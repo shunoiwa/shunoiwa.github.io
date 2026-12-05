@@ -28,15 +28,18 @@
 .range-group > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .range-group .range-group { margin-left: 20px; border-bottom: 0; border-top: 1px solid var(--line); }
 .range-group .range-group > summary { font-size: 16px; }
-.range-instrument {
+.range-instruments {
   display: grid;
-  grid-template-columns: minmax(180px, 1fr) minmax(0, 3fr);
-  gap: 12px 28px;
-  align-items: center;
-  padding: 24px 4px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+  align-items: start;
+}
+.range-instrument {
+  min-width: 0;
+  padding: 20px 4px;
   border-top: 1px solid var(--line);
 }
-.range-instrument > header { min-width: 0; }
+.range-instrument > header { min-width: 0; margin-bottom: 12px; }
 .range-instrument h3 { margin: 0 0 4px; font-size: 18px; line-height: 1.5; overflow-wrap: anywhere; }
 .range-instrument .range-instrument-en { margin: 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
 .range-instrument .range-transpose { margin: 12px 0 0; color: var(--ink); font-size: 14px; }
@@ -49,7 +52,7 @@
 .range-numbers { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 8px 0 0; font-size: 14px; color: var(--muted); }
 .range-numbers dt { display: inline; }
 .range-numbers dd { display: inline; margin: 0 0 0 8px; color: var(--ink); }
-.range-instrument .range-remarks { grid-column: 2; margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.range-instrument .range-remarks { margin: 12px 0 0; line-height: 1.8; white-space: pre-line; overflow-wrap: anywhere; }
 .range-unpitched { margin: 8px 0; color: var(--muted); }
 .range-sr-only {
   position: absolute;
@@ -62,9 +65,9 @@
   white-space: nowrap;
   border: 0;
 }
-@media (max-width: 700px) {
-  .range-instrument { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 20px 0; }
-  .range-instrument .range-remarks { grid-column: 1; }
+@media (max-width: 900px) {
+  .range-instruments { grid-template-columns: minmax(0, 1fr); }
+  .range-instrument { padding: 20px 0; }
   .range-group .range-group { margin-left: 10px; }
   .range-instrument .range-transpose { margin-top: 6px; }
 }

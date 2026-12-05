@@ -64,9 +64,11 @@
   }
 
   function remarksText(detail) {
-    const value = detail.remarks ?? detail.remark ?? detail.notes ?? detail.note ?? detail.comment;
-    if (typeof value === "string") return value.trim();
-    if (value && typeof value.ja === "string") return value.ja.trim();
+    for (const key of ["description", "remarks", "remark", "notes", "note", "comment"]) {
+      const value = detail[key];
+      const text = typeof value === "string" ? value : value?.ja;
+      if (typeof text === "string" && text.trim()) return text.trim();
+    }
     return "";
   }
 
@@ -84,7 +86,7 @@
     figure.append(score, caption);
     article.append(figure);
     const remarks = remarksText(detail);
-    if (remarks) article.append(element("p", "range-remarks", remarks));
+    if (remarks) article.append(element("p", "range-remarks", `備考：${remarks}`));
     figures.set(score, { detail, label, caption });
     return article;
   }
@@ -94,11 +96,13 @@
     group.open = first;
     group.append(element("summary", "", node.name || key));
     const metadata = node.detail || node.details || {};
+    const instruments = element("div", "range-instruments");
     Object.entries(node.insts || {}).forEach(([name, label]) => {
       const detail = metadata[name] || {};
       const hasRange = [detail.minMidiStandard, detail.maxMidiStandard, detail.minMidiAdvanced, detail.maxMidiAdvanced].some(validMidi);
-      if (hasRange || remarksText(detail)) group.append(instrument(name, label, detail));
+      if (hasRange || remarksText(detail)) instruments.append(instrument(name, label, detail));
     });
+    if (instruments.children.length) group.append(instruments);
     Object.entries(node.groups || {}).forEach(([name, child]) => {
       const subgroup = category(name, child);
       if (subgroup) group.append(subgroup);

@@ -363,7 +363,8 @@ Important instrument rename:
 - VexFlow 4.2.5 is vendored with its license under `vendor/vexflow/`; rendering needs no CDN or remote music font.
 - Whole-note endpoints are joined by a solid standard-range line and dotted advanced extensions. Each identical lower/upper limit independently omits its duplicate outer endpoint and dotted extension.
 - More than two ledger lines triggers octave notation (`8va`, `8vb`, `15ma`, `15mb`). Standard/advanced endpoints on the same side use a shared octave shift. Actual pitches remain unchanged in labels and accessibility descriptions. Broad ranges use a grand staff.
-- Nonempty `remarks` (or `remark`, `notes`, `note`, `comment`) is displayed as plain text; empty remarks are omitted. The live JSON is fetched on HTTP; file viewing and fetch failures use the embedded `instrument-data-fallback`. Refresh this fallback when editing instrument metadata for offline previews.
+- Nonempty `description` (or `remarks`, `remark`, `notes`, `note`, `comment`) is displayed as plain text prefixed with `備考：` below the range figure and pitch labels; empty remarks are omitted. The live JSON is fetched on HTTP; file viewing and fetch failures use the embedded `instrument-data-fallback`. Refresh this fallback when editing instrument metadata for offline previews.
+- Each category's instrument rows use a two-column desktop grid above 900px. Odd final items occupy only the left column; narrower viewports use one column. Nested classifications retain their own separate grids.
 - `instrument-ranges.css` is scoped to the information page. Private regression tests live in ignored `scripts/test-instrument-ranges.cjs` and cover all 66 instruments, duplicate endpoint removal, octave notation, mobile sizing, transposition, remarks, and disclosure keyboard controls.
 
 ## Map SVG Feature
