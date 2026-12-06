@@ -3623,5 +3623,64 @@
             "ja": null,
             "en": null
         }
+    },
+    {
+        "id": {
+            "form": "WOD",
+            "number": 28,
+            "mov": null
+        },
+        "title": {
+            "ja": "聖夜の大脱走",
+            "en": "The Great Christmas Escape"
+        },
+        "party": [
+            "Alto Saxophone",
+            "Alto Saxophone",
+            "Tenor Saxophone",
+            "Tenor Saxophone 2",
+            "Baritone Saxophone",
+            "Drumset (opt.)"
+        ],
+        "duration": 275,
+        "difficulty": {
+            "overall": "E",
+            "parts": [
+                {
+                    "id": "P1",
+                    "grade": "F-"
+                },
+                {
+                    "id": "P2",
+                    "grade": "E"
+                },
+                {
+                    "id": "P3",
+                    "grade": "E-"
+                },
+                {
+                    "id": "P4",
+                    "grade": "D+"
+                },
+                {
+                    "id": "P5",
+                    "grade": "E-"
+                },
+                {
+                    "id": "P6",
+                    "grade": "E-"
+                }
+            ]
+        },
+        "sells": {
+            "youtube": "https://youtu.be/z2hloUt5RG4",
+            "booth": "https://weaghk.booth.pm/items/9311030",
+            "instagram": "https://www.instagram.com/p/Dgl2QQ3xv-I/",
+            "price": 3000
+        },
+        "comment": {
+            "ja": "ドラムセットがなくても演奏できます。",
+            "en": "You can play without Drumset."
+        }
     }
 ]
