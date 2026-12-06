@@ -583,7 +583,7 @@
                     "minMidiAdvanced": 36,
                     "maxMidiAdvanced": 62,
                     "transpose": 0,
-                    "description": "4台以上、ペダル式を想定。"
+                    "description": "4台以上、メータ付きペダル式を想定。"
                 },
                 "Drumset": {
                     "minMidiStandard": null,

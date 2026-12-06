@@ -2,7 +2,7 @@
 
 MUSIC WEAGHK site work history and handoff notes
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 Root directory used in the latest work: `D:\shunoiwa.github.io`
 
 This file records the practical history of the site migration and the song list tool so another PC or another editor can continue the project without needing the full chat history.
@@ -479,6 +479,15 @@ Song list motion:
 - Detail panels fade in/out over 260ms, including when switching songs. A reversed fade resumes from its current opacity; closing panels are inert until removed.
 - Alternate-instrument part cards flip around the vertical axis over 400ms. Labels change halfway through the flip, with rapid clicks reconciled to the last requested selection.
 - Reduced-motion preferences skip the scripted fades and flips; CSS transitions are also reduced.
+
+Optional song parts (2026-12-06):
+
+- `songlist/songlist4.html` treats a trimmed instrument name ending in a half-width space plus `(opt.)` as optional, case-insensitively. Any marked name in an alternative-instrument array makes the entire part optional. Missing spaces and text after the marker are not accepted.
+- Optional parts are excluded from both instrumentation naming and effective player counts. The all-accompaniment fallback also excludes optional parts; an all-optional song has a zero effective count.
+- Detailed instrumentation retains the original order, indices, P1/P2 difficulty mapping and alternative toggles. Optional parts display `[o]` (taking precedence over accompaniment `[a]` if both apply); other accompaniment parts still use `[a]`. Display names omit only valid trailing markers, and a square neutral badge says `オプション` / `Optional` beside the instrument name.
+- The embedded catalog was refreshed to all 75 current songs, including WOD0028. Its actual data is tested as a saxophone quintet with six displayed parts, with Drumset `[o]` retaining its original P6 grade E-. Keep this backup synchronized when adding songs for local file viewing.
+- Instrument filtering still searches optional parts with the existing main-instrument matching rules. No catalog entries are reordered or rewritten.
+- Private tests in ignored `scripts/test-songlist-optional.cjs` compare existing song headings/counts against HEAD and use temporary browser fixtures for optional-part classification, filters, localization, alternatives, difficulty alignment and narrow layouts.
 
 Song difficulty data and part cards:
 
