@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-431.88 -98.499 650.407 344.419" width="1951.222" height="1033.256" role="img">
+  <title>Percussion setup</title>
+  <desc>Overhead layout. One viewBox unit represents one centimeter. Dashed outlines indicate uncommon timpani sizes.</desc>
+  <g data-preset="timp.-23">
+    <title>Timp. 23''</title>
+    <circle cx="39.18" cy="147.91" r="29.21" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="timp.-23" />
+    <text x="39.18" y="150.086" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4">Timp. 23''</text>
+  </g>
+  <g data-preset="timp.-26">
+    <title>Timp. 26''</title>
+    <circle cx="-15.44" cy="114" r="33.02" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="timp.-26" />
+    <text x="-15.44" y="116.176" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4">Timp. 26''</text>
+  </g>
+  <g data-preset="timp.-29">
+    <title>Timp. 29''</title>
+    <circle cx="-85.74" cy="122.2" r="36.83" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="timp.-29" />
+    <text x="-85.74" y="124.376" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4">Timp. 29''</text>
+  </g>
+  <g data-preset="timp.-32">
+    <title>Timp. 32''</title>
+    <circle cx="-108.17" cy="197.28" r="40.64" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="timp.-32" />
+    <text x="-108.17" y="199.456" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4">Timp. 32''</text>
+  </g>
+  <g data-preset="yx-500r">
+    <title>Xyl. 3.5 oct. (YX-500R)</title>
+    <polygon points="-14.797,-56.612 123.218,-65.716 131.033,-21.4 -1.774,17.249" fill="#e8eddd" stroke="#35434b" stroke-width="0.7" data-part="yx-500r" />
+    <text x="59.42" y="-29.444" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4" transform="rotate(-10 59.42 -31.62)">Xyl. 3.5 oct.</text>
+  </g>
+  <g data-preset="yg-1210">
+    <title>Glk. 2.5 oct. (YG-1210)</title>
+    <polygon points="124.796,-69.434 205.318,-73.478 210.527,-43.934 133.479,-20.194" fill="#e8eddd" stroke="#35434b" stroke-width="0.7" data-part="yg-1210" />
+    <text x="168.53" y="-49.584" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4" transform="rotate(-10 168.53 -51.76)">Glk. 2.5 oct.</text>
+  </g>
+  <g data-preset="tom-6">
+    <title>Tom 6''</title>
+    <circle cx="-236.09" cy="107.62" r="7.62" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="tom-6" />
+    <text x="-236.09" y="108.522" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="2.653">Tom 6''</text>
+  </g>
+  <g data-preset="tom-8">
+    <title>Tom 8''</title>
+    <circle cx="-252.68" cy="100.59" r="10.16" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="tom-8" />
+    <text x="-252.68" y="101.793" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="3.538">Tom 8''</text>
+  </g>
+  <g data-preset="tom-10">
+    <title>Tom 10''</title>
+    <circle cx="-227.98" cy="126.27" r="12.7" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="tom-10" />
+    <text x="-227.98" y="127.586" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="3.87">Tom 10''</text>
+  </g>
+  <g data-preset="tom-12">
+    <title>Tom 12''</title>
+    <circle cx="-273.76" cy="109.24" r="15.24" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="tom-12" />
+    <text x="-273.76" y="110.819" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="4.643">Tom 12''</text>
+  </g>
+  <g data-preset="tom-14">
+    <title>Tom 14''</title>
+    <circle cx="-299.51" cy="127.98" r="17.78" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="tom-14" />
+    <text x="-299.51" y="129.822" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="5.417">Tom 14''</text>
+  </g>
+  <g data-preset="tom-16">
+    <title>Tom 16''</title>
+    <circle cx="-225.87" cy="157.67" r="20.32" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="tom-16" />
+    <text x="-225.87" y="159.775" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.191">Tom 16''</text>
+  </g>
+  <g data-preset="bass-drum">
+    <title>BD 22''</title>
+    <rect x="-275.393" y="146.314" width="9" height="20" fill="#e2e5e6" stroke="#35434b" stroke-width="0.7" data-part="pedal" transform="rotate(205 -270.893 156.314)" />
+    <rect x="-311.3" y="162.73" width="55.88" height="40.64" fill="#dbeaf2" stroke="#35434b" stroke-width="0.7" data-part="bass-shell" transform="rotate(205 -283.36 183.05)" />
+    <text x="-288.854" y="197.008" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4" transform="rotate(25 -288.854 194.832)">BD 22''</text>
+  </g>
+  <g data-preset="crash">
+    <title>Crash 16''</title>
+    <circle cx="-210.35" cy="101.45" r="20.32" fill="#f5ebcb" stroke="#35434b" stroke-width="0.7" data-part="crash" />
+    <text x="-210.35" y="103.134" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="4.953">Crash 16''</text>
+  </g>
+  <g data-preset="ym-5100a">
+    <title>Mrm. 5 oct. (YM-5100A)</title>
+    <polygon points="-405.995,-90.499 -152.537,-24.889 -163.268,35.972 -423.88,10.937" fill="#e8eddd" stroke="#35434b" stroke-width="0.7" data-part="ym-5100a" />
+    <text x="-286.42" y="-14.944" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4" transform="rotate(10 -286.42 -17.12)">Mrm. 5 oct.</text>
+  </g>
+  <g data-preset="yv-3030ms">
+    <title>Vib. 3 oct. (YV-3030MS)</title>
+    <polygon points="-142.35,-32.421 -14.71,-39.899 -7,3.826 -129.5,40.455" fill="#e8eddd" stroke="#35434b" stroke-width="0.7" data-part="yv-3030ms" />
+    <text x="-73.39" y="-4.834" fill="#182227" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.4" transform="rotate(-10 -73.39 -7.01)">Vib. 3 oct.</text>
+  </g>
+</svg>

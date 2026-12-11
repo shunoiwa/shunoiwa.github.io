@@ -2,7 +2,7 @@
 
 MUSIC WEAGHK site work history and handoff notes
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 Root directory used in the latest work: `D:\shunoiwa.github.io`
 
 This file records the practical history of the site migration and the song list tool so another PC or another editor can continue the project without needing the full chat history.
@@ -484,10 +484,28 @@ Optional song parts (2026-12-06):
 
 - `songlist/songlist4.html` treats a trimmed instrument name ending in a half-width space plus `(opt.)` as optional, case-insensitively. Any marked name in an alternative-instrument array makes the entire part optional. Missing spaces and text after the marker are not accepted.
 - Optional parts are excluded from both instrumentation naming and effective player counts. The all-accompaniment fallback also excludes optional parts; an all-optional song has a zero effective count.
-- Detailed instrumentation retains the original order, indices, P1/P2 difficulty mapping and alternative toggles. Optional parts display `[o]` (taking precedence over accompaniment `[a]` if both apply); other accompaniment parts still use `[a]`. Display names omit only valid trailing markers, and a square neutral badge says `オプション` / `Optional` beside the instrument name.
+- Detailed instrumentation retains the original order, indices, P1/P2 difficulty mapping and alternative toggles. Optional parts display `[o]` (taking precedence over accompaniment `[a]` if both apply); other accompaniment parts still use `[a]`. Display names omit only valid trailing markers. The additional `オプション` / `Optional` badge was removed on 2026-12-08; `[o]` remains.
 - The embedded catalog was refreshed to all 75 current songs, including WOD0028. Its actual data is tested as a saxophone quintet with six displayed parts, with Drumset `[o]` retaining its original P6 grade E-. Keep this backup synchronized when adding songs for local file viewing.
 - Instrument filtering still searches optional parts with the existing main-instrument matching rules. No catalog entries are reordered or rewritten.
 - Private tests in ignored `scripts/test-songlist-optional.cjs` compare existing song headings/counts against HEAD and use temporary browser fixtures for optional-part classification, filters, localization, alternatives, difficulty alignment and narrow layouts.
+
+Song and part notices (2026-12-08):
+
+- Existing song-level `comment` is displayed once, in red immediately below the detail title rather than in the bottom information grid. Its existing language fallback behavior is retained.
+- Optional `partNotes` is independent from `comment`. Null/missing values are empty; `P1`, `P2`, etc. refer to the original `party` indices, including accompaniment and optional parts.
+- Each active-language part note combines `common` once with `byInstrument` for only the selected instrument. Lookup uses the exact original instrument name, including spaces, `(accomp.)` and `(opt.)`; display labels are never used as lookup keys. Missing JA/EN text does not fall back to another language.
+- A Lucide triangle-alert button appears at the part card's right edge only when the active instrument has text in the current language. Alternative flips update both the label and active note. Lucide's ISC license is bundled under `vendor/lucide/`.
+- A shared plain-text tooltip outside the cards supports hover, keyboard focus, Escape, tap/click pinning and outside-click dismissal. It stays within viewport bounds and remains hoverable. Note text and song comments preserve internal line breaks and are escaped, never interpreted as HTML.
+- Private tests `scripts/test-songlist-part-notes.cjs` exercise temporary fixtures, raw-key matching, independent languages, sparse part IDs, XSS escaping, touch/keyboard/hover, viewport fitting, and fetched/embedded data paths. No test notices are written to the catalog.
+
+Percussion instrument sizes and recommended setups (2026-12-11):
+
+- All nine PER songs now have JA/EN `partNotes` for required keyboard-percussion model sizes, based on the MusicXML range analysis. Notes use original catalog P1/P2 indices, not XML part IDs; PER0001's extra XML part does not shift its catalog notices.
+- Combined instrument parts list both required models in one common note. PER0002's three shared-marimba parts each identify the 5-octave model. Existing PER0008 P3 instrument-specific text is preserved without a duplicate common notice. New notices include the sounding range of the model; no ratings or score files were changed.
+- The song-list embedded catalog is synchronized with `songdatas.json`, including existing user edits, for local file viewing.
+- `songlist/pos/PER0008.svg` is a published copy of the release tool's recommended setup. Add further diagrams as `songlist/pos/SONGID.svg`; the matching detail card reveals its rounded `おすすめ配置` / `Recommended Setup` button immediately after the instrumentation/title help mark only after the SVG loads successfully.
+- The diagram opens as an image in a native modal dialog, without injecting SVG markup. The close button, outside click and Escape dismiss it; focus returns to the opener, background interaction/scrolling is blocked while open, and the layout fits desktop/mobile viewports.
+- Private `scripts/test-songlist-setup.cjs` verifies all nine songs' notices, preserved existing notes, catalog/fallback equality, HTTP/file diagram discovery, missing diagrams, localization, modal focus/closing, and desktop/mobile screenshots. Existing optional-part and part-note regression tests also pass.
 
 Song difficulty data and part cards:
 
