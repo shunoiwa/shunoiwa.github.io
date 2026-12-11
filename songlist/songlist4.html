@@ -568,14 +568,6 @@ select:focus {
 }
 
 .detail-heading { min-width: 0; }
-.song-notice {
-    margin: 10px 0 0;
-    color: var(--rose, #b21639);
-    font-size: 0.95rem;
-    line-height: 1.7;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-}
 
 .close-detail {
     flex: 0 0 auto;
@@ -1936,7 +1928,6 @@ function createDetailCard(song) {
         <div class="detail-head">
             <div class="detail-heading">
                 <h3 class="detail-title">${title}</h3>
-                ${commentBlock(song.comment)}
             </div>
             <button type="button" class="close-detail" aria-label="${escapeHtml(t("close"))}">×</button>
         </div>
@@ -1950,6 +1941,7 @@ function createDetailCard(song) {
             ${linksBlock(song.sells || {}, isHighDifficulty(song))}
             ${partyBlock(song.party || [], song.difficulty, song.partNotes)}
             ${mapBlock(id, heading)}
+            ${commentBlock(song.comment)}
         </div>
     `;
 
@@ -2299,13 +2291,16 @@ function initMapBlock(card) {
 }
 
 function commentBlock(comment) {
-    const text = formatComment(comment).trim();
-    if (!text) {
+    const text = formatComment(comment);
+    if (!text.trim()) {
         return "";
     }
 
     return `
-        <p class="song-notice comment-text">${escapeHtml(text)}</p>
+        <div class="info-block is-full comment-block">
+            ${labelWithHelp(t("comment"), "comment")}
+            <p class="info-value comment-text">${escapeHtml(text)}</p>
+        </div>
     `;
 }
 

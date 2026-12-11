@@ -491,7 +491,7 @@ Optional song parts (2026-12-06):
 
 Song and part notices (2026-12-08):
 
-- Existing song-level `comment` is displayed once, in red immediately below the detail title rather than in the bottom information grid. Its existing language fallback behavior is retained.
+- Correction (2026-12-11): existing song-level `comment` remains an independent, normally colored `コメント` / `Comment` block at the end of the detail information grid. It was incorrectly moved below the title and styled as a warning during the part-note work; that conflation is now reverted. Comments retain their existing language fallback, line breaks and HTML escaping, and blank comments produce no block. No separate song-wide warning field currently exists in the catalog, so `comment` is not repurposed as one. Per-part notices are unchanged.
 - Optional `partNotes` is independent from `comment`. Null/missing values are empty; `P1`, `P2`, etc. refer to the original `party` indices, including accompaniment and optional parts.
 - Each active-language part note combines `common` once with `byInstrument` for only the selected instrument. Lookup uses the exact original instrument name, including spaces, `(accomp.)` and `(opt.)`; display labels are never used as lookup keys. Missing JA/EN text does not fall back to another language.
 - A Lucide triangle-alert button appears at the part card's right edge only when the active instrument has text in the current language. Alternative flips update both the label and active note. Lucide's ISC license is bundled under `vendor/lucide/`.
