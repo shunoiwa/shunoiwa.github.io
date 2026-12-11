@@ -557,6 +557,26 @@
         "comment": {
             "ja": "編成にコントラバスを含みますが、あくまで打楽器の補助なので、打楽器6重奏ということにしました。",
             "en": "Although the instrumentation includes contrabass, it is only used to support the percussion, so I classified this as a percussion sextet."
+        },
+        "partNotes": {
+            "P2": {
+                "common": {
+                    "ja": "3オクターヴのビブラフォンが必要（実音 F3〜F6 のモデル）。",
+                    "en": "A 3-octave vibraphone (sounding range F3–F6) is required."
+                }
+            },
+            "P3": {
+                "common": {
+                    "ja": "3½オクターヴのシロフォンが必要（実音 F4〜C8 のモデル）。\n2½オクターヴのグロッケンシュピールが必要（実音 F5〜C8 のモデル）。",
+                    "en": "A 3½-octave xylophone (sounding range F4–C8) is required.\nA 2½-octave glockenspiel (sounding range F5–C8) is required."
+                }
+            },
+            "P4": {
+                "common": {
+                    "ja": "4½オクターヴのマリンバが必要（実音 F2〜C7 のモデル）。",
+                    "en": "A 4½-octave marimba (sounding range F2–C7) is required."
+                }
+            }
         }
     },
     {
@@ -588,6 +608,26 @@
         "comment": {
             "ja": "1台のマリンバがあれば演奏できる、とても準備が楽な曲です。",
             "en": "This piece is very easy to prepare, since it can be performed with just one marimba."
+        },
+        "partNotes": {
+            "P1": {
+                "common": {
+                    "ja": "5オクターヴのマリンバが必要（実音 C2〜C7 のモデル）。\n連弾3パートで1台を共用。",
+                    "en": "A 5-octave marimba (sounding range C2–C7) is required.\nOne instrument is shared by all three parts."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "5オクターヴのマリンバが必要（実音 C2〜C7 のモデル）。\n連弾3パートで1台を共用。",
+                    "en": "A 5-octave marimba (sounding range C2–C7) is required.\nOne instrument is shared by all three parts."
+                }
+            },
+            "P3": {
+                "common": {
+                    "ja": "5オクターヴのマリンバが必要（実音 C2〜C7 のモデル）。\n連弾3パートで1台を共用。",
+                    "en": "A 5-octave marimba (sounding range C2–C7) is required.\nOne instrument is shared by all three parts."
+                }
+            }
         }
     },
     {
@@ -647,6 +687,26 @@
         "comment": {
             "ja": "単純7拍子(複合ではなく)の曲を作ろう！という試みの結果です。",
             "en": "This is the result of an attempt to write a piece in simple 7/4 meter, not compound meter."
+        },
+        "partNotes": {
+            "P1": {
+                "common": {
+                    "ja": "3½オクターヴのシロフォンが必要（実音 F4〜C8 のモデル）。",
+                    "en": "A 3½-octave xylophone (sounding range F4–C8) is required."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "3オクターヴのビブラフォンが必要（実音 F3〜F6 のモデル）。",
+                    "en": "A 3-octave vibraphone (sounding range F3–F6) is required."
+                }
+            },
+            "P4": {
+                "common": {
+                    "ja": "5オクターヴのマリンバが必要（実音 C2〜C7 のモデル）。",
+                    "en": "A 5-octave marimba (sounding range C2–C7) is required."
+                }
+            }
         }
     },
     {
@@ -706,6 +766,26 @@
         "comment": {
             "ja": "この曲を楽譜通りに演奏するためには6台のティンパニーが必要だと予想されます。台数が足りない場合の楽譜変更はご自由にどうぞ。",
             "en": "It is estimated that 6 timpani are required to perform this piece as written. Please feel free to make any necessary changes to the score if you do not have enough instruments."
+        },
+        "partNotes": {
+            "P1": {
+                "common": {
+                    "ja": "3½オクターヴのシロフォンが必要（実音 F4〜C8 のモデル）。\n2½オクターヴのグロッケンシュピールが必要（実音 F5〜C8 のモデル）。",
+                    "en": "A 3½-octave xylophone (sounding range F4–C8) is required.\nA 2½-octave glockenspiel (sounding range F5–C8) is required."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "3½オクターヴのビブラフォンが必要（実音 C3〜F6 のモデル）。",
+                    "en": "A 3½-octave vibraphone (sounding range C3–F6) is required."
+                }
+            },
+            "P3": {
+                "common": {
+                    "ja": "5オクターヴのマリンバが必要（実音 C2〜C7 のモデル）。",
+                    "en": "A 5-octave marimba (sounding range C2–C7) is required."
+                }
+            }
         }
     },
     {
@@ -765,6 +845,26 @@
         "comment": {
             "ja": null,
             "en": null
+        },
+        "partNotes": {
+            "P1": {
+                "common": {
+                    "ja": "3½オクターヴのシロフォンが必要（実音 F4〜C8 のモデル）。\n2½オクターヴのグロッケンシュピールが必要（実音 F5〜C8 のモデル）。",
+                    "en": "A 3½-octave xylophone (sounding range F4–C8) is required.\nA 2½-octave glockenspiel (sounding range F5–C8) is required."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "3オクターヴのビブラフォンが必要（実音 F3〜F6 のモデル）。",
+                    "en": "A 3-octave vibraphone (sounding range F3–F6) is required."
+                }
+            },
+            "P3": {
+                "common": {
+                    "ja": "5オクターヴのマリンバが必要（実音 C2〜C7 のモデル）。",
+                    "en": "A 5-octave marimba (sounding range C2–C7) is required."
+                }
+            }
         }
     },
     {
@@ -819,6 +919,26 @@
         "comment": {
             "ja": "MUSIC WEAGHKで一番人気の曲ですが、それなりに難しいので購入時はご注意ください。",
             "en": "This is the most popular piece on MUSIC WEAGHK, but it is fairly difficult, so please keep that in mind when purchasing."
+        },
+        "partNotes": {
+            "P1": {
+                "common": {
+                    "ja": "3½オクターヴのシロフォンが必要（実音 F4〜C8 のモデル）。\n2½オクターヴのグロッケンシュピールが必要（実音 F5〜C8 のモデル）。",
+                    "en": "A 3½-octave xylophone (sounding range F4–C8) is required.\nA 2½-octave glockenspiel (sounding range F5–C8) is required."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "3½オクターヴのビブラフォンが必要（実音 C3〜F6 のモデル）。",
+                    "en": "A 3½-octave vibraphone (sounding range C3–F6) is required."
+                }
+            },
+            "P3": {
+                "common": {
+                    "ja": "4½オクターヴのマリンバが必要（実音 F2〜C7 のモデル）。",
+                    "en": "A 4½-octave marimba (sounding range F2–C7) is required."
+                }
+            }
         }
     },
     {
@@ -878,6 +998,26 @@
         "comment": {
             "ja": null,
             "en": null
+        },
+        "partNotes": {
+            "P1": {
+                "common": {
+                    "ja": "3½オクターヴのシロフォンが必要（実音 F4〜C8 のモデル）。\n2½オクターヴのグロッケンシュピールが必要（実音 F5〜C8 のモデル）。",
+                    "en": "A 3½-octave xylophone (sounding range F4–C8) is required.\nA 2½-octave glockenspiel (sounding range F5–C8) is required."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "3オクターヴのビブラフォンが必要（実音 F3〜F6 のモデル）。",
+                    "en": "A 3-octave vibraphone (sounding range F3–F6) is required."
+                }
+            },
+            "P3": {
+                "common": {
+                    "ja": "4½オクターヴのマリンバが必要（実音 F2〜C7 のモデル）。",
+                    "en": "A 4½-octave marimba (sounding range F2–C7) is required."
+                }
+            }
         }
     },
     {
@@ -932,6 +1072,28 @@
         "comment": {
             "ja": null,
             "en": null
+        },
+        "partNotes": {
+            "P3": {
+                "byInstrument": {
+                    "Marimba": {
+                        "ja": "5オクターヴが必要。",
+                        "en": "Required 5-oct. Marimba."
+                    }
+                }
+            },
+            "P1": {
+                "common": {
+                    "ja": "2½オクターヴのグロッケンシュピールが必要（実音 F5〜C8 のモデル）。\n3オクターヴのシロフォンが必要（実音 C5〜C8 のモデル）。",
+                    "en": "A 2½-octave glockenspiel (sounding range F5–C8) is required.\nA 3-octave xylophone (sounding range C5–C8) is required."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "3オクターヴのビブラフォンが必要（実音 F3〜F6 のモデル）。",
+                    "en": "A 3-octave vibraphone (sounding range F3–F6) is required."
+                }
+            }
         }
     },
     {
@@ -986,6 +1148,26 @@
         "comment": {
             "ja": null,
             "en": null
+        },
+        "partNotes": {
+            "P1": {
+                "common": {
+                    "ja": "2½オクターヴのグロッケンシュピールが必要（実音 F5〜C8 のモデル）。\n3オクターヴのシロフォンが必要（実音 C5〜C8 のモデル）。",
+                    "en": "A 2½-octave glockenspiel (sounding range F5–C8) is required.\nA 3-octave xylophone (sounding range C5–C8) is required."
+                }
+            },
+            "P2": {
+                "common": {
+                    "ja": "3オクターヴのビブラフォンが必要（実音 F3〜F6 のモデル）。",
+                    "en": "A 3-octave vibraphone (sounding range F3–F6) is required."
+                }
+            },
+            "P3": {
+                "common": {
+                    "ja": "4½オクターヴのマリンバが必要（実音 F2〜C7 のモデル）。",
+                    "en": "A 4½-octave marimba (sounding range F2–C7) is required."
+                }
+            }
         }
     },
     {
