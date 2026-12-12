@@ -79,7 +79,10 @@
         },
         "party": [
             "English Horn",
-            "Harp (accomp.)"
+            [
+                "Harp (accomp.)",
+                "Pianoforte"
+            ]
         ],
         "duration": 176,
         "difficulty": {
@@ -87,15 +90,16 @@
             "parts": null
         },
         "sells": {
-            "youtube": "https://www.youtube.com/watch?v=cgqq-SvR41g",
-            "booth": null,
-            "instagram": null,
-            "price": null
+            "youtube": "https://youtu.be/5uagiSSv1k0",
+            "booth": "https://weaghk.booth.pm/items/9367724",
+            "instagram": "https://www.instagram.com/p/Dg2cWT-x9oZ/",
+            "price": 2000
         },
         "comment": {
             "ja": null,
             "en": null
-        }
+        },
+        "partNotes": null
     },
     {
         "id": {
@@ -117,11 +121,11 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "D+"
+                    "grade": "D"
                 },
                 {
                     "id": "P2",
-                    "grade": "D"
+                    "grade": "C"
                 }
             ]
         },
@@ -134,7 +138,8 @@
         "comment": {
             "ja": null,
             "en": null
-        }
+        },
+        "partNotes": null
     },
     {
         "id": {
@@ -238,7 +243,7 @@
                 },
                 {
                     "id": "P2",
-                    "grade": "E+"
+                    "grade": "F+"
                 }
             ]
         },
@@ -249,9 +254,10 @@
             "price": 3000
         },
         "comment": {
-            "ja": null,
-            "en": null
-        }
+            "ja": "スタッカートと跳躍が多く、極めて演奏負荷の高い曲です。",
+            "en": "With its frequent staccato passages and wide leaps, this piece is extremely demanding to perform."
+        },
+        "partNotes": null
     },
     {
         "id": {
@@ -269,15 +275,15 @@
         ],
         "duration": 227,
         "difficulty": {
-            "overall": "E",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E"
+                    "grade": "D+"
                 },
                 {
                     "id": "P2",
-                    "grade": "E-"
+                    "grade": "C"
                 }
             ]
         },
@@ -288,9 +294,10 @@
             "price": 3000
         },
         "comment": {
-            "ja": null,
-            "en": null
-        }
+            "ja": "スロートノートにおけるパッセージの局在があり、全体的な音域の遷移も激しい曲となっております。",
+            "en": "The piece features passages concentrated in the throat-tone register, along with frequent, dramatic shifts between registers."
+        },
+        "partNotes": null
     },
     {
         "id": {
@@ -386,15 +393,15 @@
         ],
         "duration": 181,
         "difficulty": {
-            "overall": "G",
+            "overall": "F",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "G"
+                    "grade": "F"
                 },
                 {
                     "id": "P2",
-                    "grade": "F+"
+                    "grade": "G+"
                 }
             ]
         },
@@ -405,9 +412,10 @@
             "price": 3000
         },
         "comment": {
-            "ja": null,
-            "en": null
-        }
+            "ja": "アルトサックスも高音域が多く難しいですが、特に伴奏が極めて高難易度です。\n",
+            "en": "The alto saxophone part is challenging due to its frequent use of the high register, but the accompaniment is especially demanding."
+        },
+        "partNotes": null
     },
     {
         "id": {
@@ -425,15 +433,15 @@
         ],
         "duration": 92,
         "difficulty": {
-            "overall": "E",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E"
+                    "grade": "D"
                 },
                 {
                     "id": "P2",
-                    "grade": "E"
+                    "grade": "D+"
                 }
             ]
         },
@@ -446,7 +454,8 @@
         "comment": {
             "ja": "長めのアドリブがあります。この部分に高音がありますが、別に必須というわけではないので、難度は低めにしました。",
             "en": "There is a fairly long ad-lib section. It includes some high notes, but they are not strictly required, so I kept the difficulty rating on the lower side."
-        }
+        },
+        "partNotes": null
     },
     {
         "id": {
@@ -507,11 +516,11 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E"
+                    "grade": "E+"
                 },
                 {
                     "id": "P2",
-                    "grade": "E"
+                    "grade": "E-"
                 }
             ]
         },
@@ -522,9 +531,10 @@
             "price": 3000
         },
         "comment": {
-            "ja": "ボサ・ノヴァのリズムを2倍速にしてみました。",
-            "en": "I tried doubling the speed of a bossa nova rhythm."
-        }
+            "ja": "ボサ・ノヴァのリズムを2倍速にしてみました。ブラジリアンな雰囲気を再現するため、音の折り返しや半音階が多く、実は結構難しい曲です。",
+            "en": "I tried playing a bossa nova rhythm at double speed. To capture a Brazilian feel, I included plenty of melodic twists and chromatic passages, which make the piece surprisingly challenging."
+        },
+        "partNotes": null
     },
     {
         "id": {
@@ -3405,11 +3415,11 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E"
+                    "grade": "E-"
                 },
                 {
                     "id": "P2",
-                    "grade": "E"
+                    "grade": "F+"
                 }
             ]
         },
@@ -3420,9 +3430,10 @@
             "price": 3000
         },
         "comment": {
-            "ja": "現代にありがちな和音をちりばめました。",
-            "en": "I've sprinkled in some chords that are common in contemporary music."
-        }
+            "ja": "音の密度は高いですが、スケール的なパッセージが多いので、見た目ほど非常識な難易度ではありません。",
+            "en": "Although the texture is dense, many of the passages are scale-like, so it’s not as outrageously difficult as it looks."
+        },
+        "partNotes": null
     },
     {
         "id": {
