@@ -15,15 +15,15 @@
         ],
         "duration": 213,
         "difficulty": {
-            "overall": "F",
+            "overall": "E",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "F"
+                    "grade": "E"
                 },
                 {
                     "id": "P2",
-                    "grade": "E+"
+                    "grade": "G"
                 }
             ]
         },
@@ -53,8 +53,13 @@
         ],
         "duration": 139,
         "difficulty": {
-            "overall": "C",
-            "parts": null
+            "overall": "D",
+            "parts": [
+                {
+                    "id": "P1",
+                    "grade": "D"
+                }
+            ]
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=YTnzhXoKGPY",
@@ -81,13 +86,22 @@
             "English Horn",
             [
                 "Harp (accomp.)",
-                "Pianoforte"
+                "Pianoforte (accomp.)"
             ]
         ],
         "duration": 176,
         "difficulty": {
             "overall": "A",
-            "parts": null
+            "parts": [
+                {
+                    "id": "P1",
+                    "grade": "A"
+                },
+                {
+                    "id": "P2",
+                    "grade": "C"
+                }
+            ]
         },
         "sells": {
             "youtube": "https://youtu.be/5uagiSSv1k0",
@@ -165,7 +179,7 @@
                 },
                 {
                     "id": "P2",
-                    "grade": "C+"
+                    "grade": "B"
                 }
             ]
         },
@@ -196,15 +210,15 @@
         ],
         "duration": 281,
         "difficulty": {
-            "overall": "E",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E"
+                    "grade": "D"
                 },
                 {
                     "id": "P2",
-                    "grade": "D+"
+                    "grade": "C"
                 }
             ]
         },
@@ -243,7 +257,7 @@
                 },
                 {
                     "id": "P2",
-                    "grade": "F+"
+                    "grade": "F"
                 }
             ]
         },
@@ -279,7 +293,7 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "D+"
+                    "grade": "D"
                 },
                 {
                     "id": "P2",
@@ -315,11 +329,11 @@
         ],
         "duration": 207,
         "difficulty": {
-            "overall": "E",
+            "overall": "F",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E+"
+                    "grade": "F"
                 },
                 {
                     "id": "P2",
@@ -362,7 +376,7 @@
                 },
                 {
                     "id": "P2",
-                    "grade": "E-"
+                    "grade": "E"
                 }
             ]
         },
@@ -401,7 +415,7 @@
                 },
                 {
                     "id": "P2",
-                    "grade": "G+"
+                    "grade": "G"
                 }
             ]
         },
@@ -441,7 +455,7 @@
                 },
                 {
                     "id": "P2",
-                    "grade": "D+"
+                    "grade": "D"
                 }
             ]
         },
@@ -481,7 +495,7 @@
                 },
                 {
                     "id": "P2",
-                    "grade": "E+"
+                    "grade": "E"
                 }
             ]
         },
@@ -516,11 +530,11 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E+"
+                    "grade": "E"
                 },
                 {
                     "id": "P2",
-                    "grade": "E-"
+                    "grade": "E"
                 }
             ]
         },
@@ -661,32 +675,7 @@
         "duration": 244,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "B+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P6",
-                    "grade": "C-"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=0e_5DNdRaDE",
@@ -740,32 +729,7 @@
         "duration": 307,
         "difficulty": {
             "overall": "F",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D-"
-                },
-                {
-                    "id": "P6",
-                    "grade": "E"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=p3j5XRJiOtk",
@@ -819,32 +783,7 @@
         "duration": 248,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P4",
-                    "grade": "B+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "C-"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=dHT0biC5voY",
@@ -897,28 +836,7 @@
         "duration": 188,
         "difficulty": {
             "overall": "F",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "F"
-                },
-                {
-                    "id": "P2",
-                    "grade": "F-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "F"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "E+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=YauM6ts7Bz8",
@@ -972,32 +890,7 @@
         "duration": 230,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P4",
-                    "grade": "B+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "C-"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=j-KSDGL8js0",
@@ -1050,28 +943,7 @@
         "duration": 242,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=gSo-yPN0ZJM",
@@ -1126,28 +998,7 @@
         "duration": 300,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "B"
-                },
-                {
-                    "id": "P5",
-                    "grade": "B+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=DbM-kfjshRQ",
@@ -1198,15 +1049,15 @@
         ],
         "duration": 217,
         "difficulty": {
-            "overall": "F",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "F-"
+                    "grade": "D"
                 },
                 {
                     "id": "P2",
-                    "grade": "C+"
+                    "grade": "C"
                 },
                 {
                     "id": "P3",
@@ -1214,7 +1065,7 @@
                 },
                 {
                     "id": "P4",
-                    "grade": "F-"
+                    "grade": "D"
                 }
             ]
         },
@@ -1248,15 +1099,15 @@
         ],
         "duration": 265,
         "difficulty": {
-            "overall": "E",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E+"
+                    "grade": "D"
                 },
                 {
                     "id": "P2",
-                    "grade": "D+"
+                    "grade": "C"
                 },
                 {
                     "id": "P3",
@@ -1264,11 +1115,11 @@
                 },
                 {
                     "id": "P4",
-                    "grade": "C+"
+                    "grade": "D"
                 },
                 {
                     "id": "P5",
-                    "grade": "C+"
+                    "grade": "B"
                 }
             ]
         },
@@ -1308,15 +1159,15 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "F-"
+                    "grade": "F"
                 },
                 {
                     "id": "P2",
-                    "grade": "E+"
+                    "grade": "F"
                 },
                 {
                     "id": "P3",
-                    "grade": "D"
+                    "grade": "F"
                 },
                 {
                     "id": "P4",
@@ -1324,7 +1175,7 @@
                 },
                 {
                     "id": "P5",
-                    "grade": "C+"
+                    "grade": "E"
                 },
                 {
                     "id": "P6",
@@ -1332,7 +1183,7 @@
                 },
                 {
                     "id": "P7",
-                    "grade": "D-"
+                    "grade": "D"
                 }
             ]
         },
@@ -1438,15 +1289,15 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "F-"
+                    "grade": "G"
                 },
                 {
                     "id": "P2",
-                    "grade": "E"
+                    "grade": "F"
                 },
                 {
                     "id": "P3",
-                    "grade": "E-"
+                    "grade": "F"
                 },
                 {
                     "id": "P4",
@@ -1454,7 +1305,7 @@
                 },
                 {
                     "id": "P5",
-                    "grade": "F-"
+                    "grade": "F"
                 }
             ]
         },
@@ -1490,32 +1341,7 @@
         "duration": 404,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=0lOB0TixuII",
@@ -1548,28 +1374,7 @@
         "duration": 266,
         "difficulty": {
             "overall": "F",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "F-"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/GWUDHOfm-Rc",
@@ -1602,28 +1407,7 @@
         "duration": 257,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/YYR2x4sIvB8",
@@ -1658,24 +1442,7 @@
         "duration": 284,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/-a9C-TN9XRI",
@@ -1803,24 +1570,7 @@
         "duration": 117,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D-"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/5AGMR6-__zc",
@@ -1950,28 +1700,7 @@
         "duration": 217,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/ThNEBdms1Jg",
@@ -2007,40 +1736,7 @@
         "duration": 217,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "B+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D"
-                },
-                {
-                    "id": "P6",
-                    "grade": "C"
-                },
-                {
-                    "id": "P7",
-                    "grade": "B+"
-                },
-                {
-                    "id": "P8",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=BZuERH3mXPs&list=PLTFhr8J9_gzLDonm5tWUV9xW3MzEO0_4R&index=13",
@@ -2072,24 +1768,7 @@
         "duration": 170,
         "difficulty": {
             "overall": "F",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "F-"
-                },
-                {
-                    "id": "P2",
-                    "grade": "F"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://www.youtube.com/watch?v=__MnYiTwnf0&list=PLTFhr8J9_gzLDonm5tWUV9xW3MzEO0_4R&index=14",
@@ -2155,32 +1834,7 @@
         "duration": 367,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D-"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/deK9fKTzqRw?si=B77Iuuz3v3nvI9IJ",
@@ -2212,24 +1866,7 @@
         "duration": 207,
         "difficulty": {
             "overall": "C",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/tpeo4hSR_CQ?si=2rqjE6R6M4I8WmhG",
@@ -2263,32 +1900,7 @@
         "duration": 352,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C"
-                },
-                {
-                    "id": "P5",
-                    "grade": "C"
-                },
-                {
-                    "id": "P6",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/Y10bUP3n_hI?si=6lQr05SGrTPM0pJe",
@@ -2320,24 +1932,7 @@
         "duration": 245,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/Hsj4sqgh-Uk",
@@ -2368,20 +1963,7 @@
         "duration": 102,
         "difficulty": {
             "overall": "B",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "B+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "B"
-                },
-                {
-                    "id": "P3",
-                    "grade": "B"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/7WJ8rCyKdsM",
@@ -2413,24 +1995,7 @@
         "duration": 105,
         "difficulty": {
             "overall": "B",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "B"
-                },
-                {
-                    "id": "P2",
-                    "grade": "B-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "A+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "B-"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/RJVFH_YOtRI",
@@ -2463,28 +2028,7 @@
         "duration": 285,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C"
-                },
-                {
-                    "id": "P5",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/2Uc4yLkQ6Qo",
@@ -2518,32 +2062,7 @@
         "duration": 252,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D-"
-                },
-                {
-                    "id": "P5",
-                    "grade": "C"
-                },
-                {
-                    "id": "P6",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/2ZfUb4xtjvM",
@@ -2576,28 +2095,7 @@
         "duration": 272,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D"
-                },
-                {
-                    "id": "P5",
-                    "grade": "C"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/afZNo6pV2YU",
@@ -2628,20 +2126,7 @@
         "duration": 283,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/U8h6Inkz60g",
@@ -2672,20 +2157,7 @@
         "duration": 214,
         "difficulty": {
             "overall": "C",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/5BhKWQ81Oy0",
@@ -2757,39 +2229,39 @@
         ],
         "duration": 240,
         "difficulty": {
-            "overall": "E",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E"
+                    "grade": "C"
                 },
                 {
                     "id": "P2",
-                    "grade": "D+"
+                    "grade": "C"
                 },
                 {
                     "id": "P3",
-                    "grade": "D"
+                    "grade": "C"
                 },
                 {
                     "id": "P4",
-                    "grade": "E+"
+                    "grade": "E"
                 },
                 {
                     "id": "P5",
-                    "grade": "E-"
+                    "grade": "E"
                 },
                 {
                     "id": "P6",
-                    "grade": "D"
+                    "grade": "C"
                 },
                 {
                     "id": "P7",
-                    "grade": "C+"
+                    "grade": "D"
                 },
                 {
                     "id": "P8",
-                    "grade": "D"
+                    "grade": "C"
                 }
             ]
         },
@@ -2825,35 +2297,35 @@
         ],
         "duration": 141,
         "difficulty": {
-            "overall": "F",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "F-"
-                },
-                {
-                    "id": "P2",
                     "grade": "E"
                 },
                 {
+                    "id": "P2",
+                    "grade": "D"
+                },
+                {
                     "id": "P3",
-                    "grade": "F"
+                    "grade": "E"
                 },
                 {
                     "id": "P4",
-                    "grade": "D"
+                    "grade": "B"
                 },
                 {
                     "id": "P5",
-                    "grade": "D"
+                    "grade": "C"
                 },
                 {
                     "id": "P6",
-                    "grade": "F-"
+                    "grade": "E"
                 },
                 {
                     "id": "P7",
-                    "grade": "D+"
+                    "grade": "D"
                 }
             ]
         },
@@ -2890,39 +2362,39 @@
         ],
         "duration": 440,
         "difficulty": {
-            "overall": "F",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E"
+                    "grade": "C"
                 },
                 {
                     "id": "P2",
-                    "grade": "E"
+                    "grade": "C"
                 },
                 {
                     "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "F-"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P7",
                     "grade": "D"
                 },
                 {
+                    "id": "P4",
+                    "grade": "D"
+                },
+                {
+                    "id": "P5",
+                    "grade": "C"
+                },
+                {
+                    "id": "P6",
+                    "grade": "B"
+                },
+                {
+                    "id": "P7",
+                    "grade": "B"
+                },
+                {
                     "id": "P8",
-                    "grade": "D+"
+                    "grade": "C"
                 }
             ]
         },
@@ -2960,40 +2432,7 @@
         "duration": 426,
         "difficulty": {
             "overall": "F",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "F"
-                },
-                {
-                    "id": "P5",
-                    "grade": "E"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D"
-                },
-                {
-                    "id": "P7",
-                    "grade": "D"
-                },
-                {
-                    "id": "P8",
-                    "grade": "D"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/ZD_vOyBakGM",
@@ -3029,40 +2468,7 @@
         "duration": 360,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "E+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D"
-                },
-                {
-                    "id": "P7",
-                    "grade": "D"
-                },
-                {
-                    "id": "P8",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/pIh8dhWGQMg",
@@ -3098,40 +2504,7 @@
         "duration": 374,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "E+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "E"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D"
-                },
-                {
-                    "id": "P7",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P8",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/xjjMAsO5cSs",
@@ -3167,40 +2540,7 @@
         "duration": 440,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P6",
-                    "grade": "D"
-                },
-                {
-                    "id": "P7",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P8",
-                    "grade": "D"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/lsmQuhbTxQE",
@@ -3236,40 +2576,7 @@
         "duration": 274,
         "difficulty": {
             "overall": "G",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D"
-                },
-                {
-                    "id": "P5",
-                    "grade": "F"
-                },
-                {
-                    "id": "P6",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P7",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P8",
-                    "grade": "F"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/mHds0srPW0k",
@@ -3307,19 +2614,19 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "F"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P3",
                     "grade": "E"
                 },
                 {
+                    "id": "P2",
+                    "grade": "E"
+                },
+                {
+                    "id": "P3",
+                    "grade": "D"
+                },
+                {
                     "id": "P4",
-                    "grade": "E+"
+                    "grade": "F"
                 },
                 {
                     "id": "P5",
@@ -3327,11 +2634,11 @@
                 },
                 {
                     "id": "P6",
-                    "grade": "E"
+                    "grade": "D"
                 },
                 {
                     "id": "P7",
-                    "grade": "F-"
+                    "grade": "E"
                 }
             ]
         },
@@ -3365,24 +2672,7 @@
         "duration": 219,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "E+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/6msVVDg_ki8",
@@ -3415,11 +2705,11 @@
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E-"
+                    "grade": "E"
                 },
                 {
                     "id": "P2",
-                    "grade": "F+"
+                    "grade": "F"
                 }
             ]
         },
@@ -3453,7 +2743,7 @@
         ],
         "duration": 146,
         "difficulty": {
-            "overall": "E",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
@@ -3465,11 +2755,11 @@
                 },
                 {
                     "id": "P3",
-                    "grade": "D+"
+                    "grade": "D"
                 },
                 {
                     "id": "P4",
-                    "grade": "E+"
+                    "grade": "E"
                 }
             ]
         },
@@ -3504,28 +2794,7 @@
         "duration": 180,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "D"
-                },
-                {
-                    "id": "P3",
-                    "grade": "D"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/GVXCymJWI_8",
@@ -3564,28 +2833,7 @@
         "duration": 161,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "E"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E"
-                },
-                {
-                    "id": "P4",
-                    "grade": "E"
-                },
-                {
-                    "id": "P5",
-                    "grade": "D+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/KQG-seD_jlU",
@@ -3623,11 +2871,11 @@
         ],
         "duration": 243,
         "difficulty": {
-            "overall": "E",
+            "overall": "D",
             "parts": [
                 {
                     "id": "P1",
-                    "grade": "E+"
+                    "grade": "D"
                 },
                 {
                     "id": "P2",
@@ -3635,15 +2883,15 @@
                 },
                 {
                     "id": "P3",
-                    "grade": "E"
+                    "grade": "D"
                 },
                 {
                     "id": "P4",
-                    "grade": "C+"
+                    "grade": "C"
                 },
                 {
                     "id": "P5",
-                    "grade": "D"
+                    "grade": "C"
                 },
                 {
                     "id": "P6",
@@ -3689,24 +2937,7 @@
         "duration": 84,
         "difficulty": {
             "overall": "B",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "B+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "B"
-                },
-                {
-                    "id": "P3",
-                    "grade": "B-"
-                },
-                {
-                    "id": "P4",
-                    "grade": "A+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/QovWsbvLz5w",
@@ -3738,24 +2969,7 @@
         "duration": 151,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C+"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/Wa-vFOEGJJc",
@@ -3787,24 +3001,7 @@
         "duration": 180,
         "difficulty": {
             "overall": "D",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P2",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P3",
-                    "grade": "C+"
-                },
-                {
-                    "id": "P4",
-                    "grade": "C"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/zdQTW9Wb_YM",
@@ -3838,32 +3035,7 @@
         "duration": 275,
         "difficulty": {
             "overall": "E",
-            "parts": [
-                {
-                    "id": "P1",
-                    "grade": "F-"
-                },
-                {
-                    "id": "P2",
-                    "grade": "E"
-                },
-                {
-                    "id": "P3",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P4",
-                    "grade": "D+"
-                },
-                {
-                    "id": "P5",
-                    "grade": "E-"
-                },
-                {
-                    "id": "P6",
-                    "grade": "E-"
-                }
-            ]
+            "parts": null
         },
         "sells": {
             "youtube": "https://youtu.be/z2hloUt5RG4",
