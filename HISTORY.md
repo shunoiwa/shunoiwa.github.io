@@ -489,6 +489,15 @@ Optional song parts (2026-12-06):
 - Instrument filtering still searches optional parts with the existing main-instrument matching rules. No catalog entries are reordered or rewritten.
 - Private tests in ignored `scripts/test-songlist-optional.cjs` compare existing song headings/counts against HEAD and use temporary browser fixtures for optional-part classification, filters, localization, alternatives, difficulty alignment and narrow layouts.
 
+Song-list search and filter sidebar:
+
+- `songlist/filters.css` is a song-list-only layout layer loaded after `theme.css`. The existing content width and desktop margins are retained, with a 280px left sidebar and the results grid to its right. The sidebar sticks below the measured site header and scrolls independently when needed.
+- At widths up to 1000px, the same filter controls move into a native left-side dialog. There are no duplicate IDs or separate filter values. The filter button shows the number of active condition groups; the result button shows the live match count. Apply, close, outside click, Escape and Enter in a search field dismiss the dialog; focus and background scrolling are restored. Enter during IME composition is ignored. Resizing back to desktop restores the sidebar without losing conditions.
+- Title, ID, overall-grade bounds, player count, duration, sale status and instrument OR/AND/exclusion behavior are preserved. The reset icon clears every condition and restores OR mode. Instrument families remain collapsible; the outer instrument selector is initially open. Compact difficulty selectors show A-G.
+- Result details respond to their available column width, and help/purchase-warning bubbles are aligned within their own information sections to avoid horizontal overflow. Existing comments, part-note tooltips, alternate flips and recommended setups remain independent.
+- Existing manual catalog edits are preserved; the embedded local fallback was synchronized with the current JSON, without changing `songdatas.json`.
+- Private `scripts/test-songlist-sidebar.cjs` covers eight widths (320-1920px), all filter families, zero results, live counts, resets, localization, persistence, drawer dismissal, focus, resizing and catalog preservation. Desktop/mobile screenshots are under `scripts/generated/sidebar-qa/`. Part-note, optional-part and recommended-setup regression suites also pass with the new responsive filter workflow.
+
 Song and part notices (2026-12-08):
 
 - Correction (2026-12-11): existing song-level `comment` remains an independent, normally colored `コメント` / `Comment` block at the end of the detail information grid. It was incorrectly moved below the title and styled as a warning during the part-note work; that conflation is now reverted. Comments retain their existing language fallback, line breaks and HTML escaping, and blank comments produce no block. No separate song-wide warning field currently exists in the catalog, so `comment` is not repurposed as one. Per-part notices are unchanged.

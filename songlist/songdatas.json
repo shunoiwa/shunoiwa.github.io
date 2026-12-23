@@ -3292,9 +3292,10 @@
             "price": 3000
         },
         "comment": {
-            "ja": null,
-            "en": null
-        }
+            "ja": "11拍子は 3+2+3+3 で捉えると多少は把握しやすいと思います。",
+            "en": "I think the 11-beat meter is a little easier to grasp if you group the beats as 3+2+3+3."
+        },
+        "partNotes": null
     },
     {
         "id": {
