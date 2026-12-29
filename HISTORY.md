@@ -471,6 +471,13 @@ The selected design combines the editorial layout, square controls, bold sans-se
 - At smaller widths, navigation tiles precede the video; the desktop maximum content width and mobile side margins are unchanged.
 - These changes are local source edits, not a deployment or a Git commit.
 
+Framed surface depth:
+
+- Closed rectangular frames no longer emphasize only one thick border. Home navigation tiles, information cards/callouts, primary buttons, song summary/detail cards and the score difficulty bubble use uniform 1px borders with a sharp, unblurred shadow offset left and down.
+- `theme.css` opts only the affected surfaces into colored depth, leaving the general no-shadow reset intact. Depth is 3px for primary buttons, 4px for song summaries and 5px for larger surfaces. Normal surfaces use the existing green palette; callouts retain gold, and difficulty bubbles follow their selected grade color.
+- `home.css` limits the new depth to framed tiles in `.home-board`, not the unframed resource band. `scores.css` preserves the speech-bubble pointer and movement while replacing its thick top border. Unframed contact sections, section dividers, navigation underlines and eyebrow markers are unchanged.
+- Private `scripts/test-frame-depth.cjs` checks all six pages at 1440px, 390px and 320px, including computed border widths/shadow offsets, hover states, several difficulty selections, setup-overlay loading/closing and page overflow. Screenshots are under `scripts/generated/frame-depth-qa/`. Sidebar, part-note and optional-part regressions pass. The standalone setup suite's full-catalog parity assertion flags a pre-existing comment mismatch between JSON and the embedded fallback; no catalog data was changed in this styling task.
+
 `songlist/songlist4.html` keeps its internal layout CSS and JavaScript. Do not replace it with `site.css`; its shared visual overrides come from `../theme.css`.
 
 Song list motion:

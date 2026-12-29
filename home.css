@@ -22,17 +22,17 @@
   gap: 8px;
   padding: 16px;
   border: 1px solid var(--line);
-  border-top: 4px solid var(--ink);
   background: var(--panel);
   text-decoration: none;
   color: var(--ink);
 }
+.home-board > .home-tile { box-shadow: -5px 5px 0 var(--frame-depth, var(--accent)) !important; }
 a.home-tile:hover { border-color: var(--accent); background: var(--soft); }
 .home-tile h2, .home-tile h3 { font-size: 19px; line-height: 1.4; margin: 0; }
 .home-tile p { font-size: 14px; line-height: 1.65; margin: 0; color: var(--muted); }
 .tile-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .tile-heading svg { width: 20px; height: 20px; flex: 0 0 auto; color: var(--accent); }
-.home-board > .home-catalog { background: var(--accent); border-color: var(--ink); color: #fff; padding: 20px; }
+.home-board > .home-catalog { --frame-depth: var(--ink); background: var(--accent); border-color: var(--ink); color: #fff; padding: 20px; }
 .home-board > .home-catalog h2 { font-size: 25px; }
 .home-board > .home-catalog p, .home-board > .home-catalog svg { color: #fff; }
 .home-board > .home-catalog:hover { background: var(--blue-dark); }
