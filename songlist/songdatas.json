@@ -3890,5 +3890,75 @@
             "ja": "ドラムセットがなくても演奏できます。",
             "en": "You can play without Drumset."
         }
+    },
+    {
+        "id": {
+            "form": "MIX",
+            "number": 6,
+            "mov": null
+        },
+        "title": {
+            "ja": "見下ろす丘",
+            "en": "The Hill Above"
+        },
+        "party": [
+            "Flute",
+            "B♭ Clarinet",
+            "Tenor Saxophone",
+            "B♭ Trumpet",
+            "F Horn",
+            "Trombone",
+            "Tuba",
+            "Timpani, Xylophone, Vibraphone"
+        ],
+        "partNotes": null,
+        "duration": 298,
+        "difficulty": {
+            "overall": "F",
+            "parts": [
+                {
+                    "id": "P1",
+                    "grade": "F"
+                },
+                {
+                    "id": "P2",
+                    "grade": "E"
+                },
+                {
+                    "id": "P3",
+                    "grade": "E"
+                },
+                {
+                    "id": "P4",
+                    "grade": "G"
+                },
+                {
+                    "id": "P5",
+                    "grade": "F"
+                },
+                {
+                    "id": "P6",
+                    "grade": "E"
+                },
+                {
+                    "id": "P7",
+                    "grade": "E"
+                },
+                {
+                    "id": "P8",
+                    "grade": "E"
+                }
+            ]
+        },
+        "sells": {
+            "youtube": "https://youtu.be/rU1B5UznNlk",
+            "booth": "https://weaghk.booth.pm/items/9587657",
+            "instagram": null,
+            "price": 3000
+        },
+        "comment": {
+            "ja": "2027年正月記念曲です。「吹奏楽っぽい曲」を目指して作曲しました。なんとなく聞き覚えのある和声進行がちらほらあります。",
+            "en": "This is a song commemorating the New Year of 2027. I composed it with the goal of creating a “wind ensemble-style piece.” There are a few harmonic progressions here and there that might sound vaguely familiar."
+        }
     }
 ]
