@@ -59,6 +59,34 @@ Song list folder:
   - Optional map SVGs for song details.
   - A map file is displayed when a file named `(SongID).svg` exists, for example `MIX0003-5.svg`.
 
+## Home News
+
+The home page reads `news.json` using `news.js`. NEWS sits between the navigation/video board and the external-link band, following the shared square/green style with left/bottom depth. Entries are newest-first; the latest starts expanded, other titles open their bodies, and the list scrolls independently to older news.
+
+Each JSON array entry has these four fields:
+
+```json
+{
+  "genre": "info",
+  "title": "お知らせの題名",
+  "content": [
+    "本文の1行目",
+    "本文の2行目",
+    "[YouTube] https://www.youtube.com/watch?v=VIDEO_ID"
+  ],
+  "date": "2099-01-01T12:00:00+09:00"
+}
+```
+
+- `genre`: `music` (notes), `update` (refresh), `info` (information) or `event` (calendar). SVGs are under `icons/news/`; unknown genres use the information icon.
+- `title`: plain text. `content` is an array of strings, one rendered line per array entry. A newline-separated string is also accepted. Exact `[label] https://...` / `[label] http://...` lines become safe external links; other content is escaped plain text, never HTML.
+- `date`: prefer ISO 8601 with an explicit offset, such as `+09:00` for Japan. A date alone (`2099-01-01`) means 00:00 Japan time; an ISO date/time without an offset also means Japan time. Displayed dates are always Japan time, independent of the visitor's timezone.
+- Future entries stay out of the rendered list until their timestamp. A client-side timer reveals them without a page reload and rechecks on focus/visibility changes. This is presentation scheduling, not access control: all JSON is public, and the visitor's clock is used. Existing open articles and focused links are preserved when scheduled news is inserted.
+- Edit only `news.json` for the published site or an HTTP local preview; reload to read newly edited JSON. `file://` uses the embedded `news-fallback` snapshot for initial local viewing, like the existing video fallback. Updating JSON alone does not update that snapshot; use HTTP to preview edits directly. Invalid/missing HTTP JSON shows a load error rather than silently using stale fallback data.
+- Initial data includes 75 verified public YouTube uploads, with 11 explicitly titled second drafts using the requested update template. All source publish timestamps were obtained from public YouTube watch-page metadata and converted to Japan time without inventing dates. Instagram/BOOTH lines are included only when those URLs exist; purchase guidance is omitted when no BOOTH URL exists. MIX0006 is intentionally excluded for the user to enter.
+- Metadata/source/timestamp checks are in ignored `scripts/generated/news-import/youtube-metadata.json` and `seed-audit.json`. Only metadata was fetched: no media was downloaded, no videos were edited, and no authentication files were changed. No song catalog values were modified.
+- Private `scripts/test-home-news.cjs` verifies 75 imported records, all revision templates/timestamps, exclusion of MIX0006, six desktop/mobile widths, all four icons, scheduled insertion without reload, Japan-time midnight, stable focus/open state, scrolling, escaped content, error/empty states and the local snapshot. Screenshots are under `scripts/generated/news-qa/`.
+
 ## Root Migration Notes
 
 The original project had files under `musicweaghk/`. The files were moved to repository root, and `home.html` became `index.html`.
